@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samuvel Travels</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#0a1a2f;color:white}
+header{background:#08142b;color:#d4af37;text-align:center;padding:25px;font-size:32px;font-weight:bold}
+nav{background:#0d2245;padding:15px;text-align:center;position:sticky;top:0}
+nav a{color:#d4af37;margin:15px;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:80px 20px;background:linear-gradient(#0a1a2f,#13294b)}
+.hero h1{color:#d4af37}
+.section{padding:40px;text-align:center}
+.places{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{background:#13294b;width:260px;padding:15px;border-radius:10px;border:1px solid #d4af37}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card h3{color:#d4af37}
+form{max-width:450px;margin:auto;background:#13294b;padding:20px;border-radius:10px}
+input,select,textarea{width:100%;padding:10px;margin:8px 0;box-sizing:border-box}
+button{background:#d4af37;border:none;padding:10px 20px;font-weight:bold;cursor:pointer;border-radius:5px}
+.gallery img{width:220px;margin:10px;border-radius:8px}
+footer{background:#08142b;color:#d4af37;text-align:center;padding:15px}
+.whatsapp{position:fixed;right:20px;bottom:20px;text-decoration:none}
+</style>
+</head>
+<body>
+<header>SAMUVEL TRAVELS</header>
+<nav>
+<a href="#">Home</a>
+<a href="#places">Places</a>
+<a href="#booking">Booking</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Explore Beautiful Tamil Nadu</h1>
+<p>Safe, Comfortable and Affordable Travel Services</p>
+</section>
+
+<section class="section" id="places">
+<h2 style="color:#d4af37">Popular Destinations</h2>
+<div class="places">
+<div class="card"><img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2"><h3>Ooty</h3><p>Beautiful hill station in the Nilgiris.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1627894483216-2138af692e32"><h3>Kodaikanal</h3><p>The Princess of Hill Stations.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073"><h3>Madurai</h3><p>Home of the famous Meenakshi Amman Temple.</p></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Thiruvalluvar_Statue_Kanyakumari.jpg"><h3>Kanyakumari</h3><p>Home of the iconic Thiruvalluvar Statue and beautiful sunrise views.</p></div>
+</div>
+</section>
+
+<section class="section" id="booking">
+<h2 style="color:#d4af37">Book Your Trip</h2>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<select><option>Select Destination</option><option>Ooty</option><option>Kodaikanal</option><option>Madurai</option><option>Kanyakumari</option><option>Rameswaram</option><option>Chennai</option><option>Kerala</option><option>Bangalore</option><option>Mysore</option><option>Yercaud</option><option>Coimbatore</option><option>Munnar</option><option>Kochi</option><option>Your Choice Destination</option></select>
+<input type="date">
+<textarea placeholder="Special Request"></textarea>
+<button type="submit">Book Now</button>
+</form>
+</section>
+
+<section class="section gallery" id="gallery">
+<h2 style="color:#d4af37">Gallery</h2>
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<img src="https://images.unsplash.com/photo-1526779259212-756e7e1b0c7e">
+</section>
+
+<section class="section" id="contact">
+<h2 style="color:#d4af37">Contact Us</h2>
+<p>Email: samuveltravels24@gmail.com</p>
+<p>Phone: Available Soon</p>
+
+</section>
+
+<footer>© 2026 Samuvel Travels. All Rights Reserved.</footer>
+</body>
+</html>
